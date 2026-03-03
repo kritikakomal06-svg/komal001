@@ -1,4 +1,4 @@
-public class PrintOOPS {
+public class oopsbanneruc1 {
  public static void main(String args[]){
      System.out.println("OOPS");
     }
